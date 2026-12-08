@@ -6,7 +6,7 @@
 
 
 
-- 🔭 I’m currently working on [VUNO](vuno.co)
+- 🔭 I'm developing all sorts of things using Claude Code. Claude Code is awesome!
 
 
 <h3 align="left">Languages and Tools:</h3>
